@@ -1,4 +1,4 @@
-const DATA_VERSION = "20261204193328";
+const DATA_VERSION = "20261205030027";
 
 const dataUrl = (path) => `${path}?v=${DATA_VERSION}`;
 
