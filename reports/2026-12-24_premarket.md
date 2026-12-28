@@ -1,6 +1,6 @@
 # Premarket Timing Report - 2026-12-24
 
-Generated: 2026-12-25 17:28 UTC / 2026-12-25 12:28 EST
+Generated: 2026-12-28 21:18 UTC / 2026-12-28 16:18 EST
 
 This is a research report only, not financial advice.
 Note: Generated after the regular-session open; treat this as a pre-market-format early-session report.
@@ -36,9 +36,9 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 
 ### AVGO
 - Price: 398.38
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 403.99
+- Session Move: 1.4%
+- Session Context: After-hours: 403.99 (1.4% vs prior close) at 2026-12-28 16:15 EST
 - Volume: 9,754,900 vs 20D avg 33,783,090
 - Volume vs 20D Avg: 0.29x
 - 20D Max Volume: 100,368,800
@@ -46,8 +46,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W 2.4%, 1M 32.3%, 3M 12.9%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Repair Needed
+- Live Pivot Gap: 0.2%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Bullish Expansion
@@ -86,16 +86,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Repair Needed
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 403.99 (1.4% vs prior close) at 2026-12-28 16:15 EST
 - Key Level: Pivot 403.00; needs reclaim/hold above for confirmation
 - Invalidation Level: 278.00
 - Comment: Trend gate fail; No Trend; MA MA Bullish Expansion; short MA Bullish Expansion; EXPMA EXPMA Bullish Expansion; -1.1% vs pivot; pullbacks -11.4% / -24.7% / -13.1% / -6.0%; volume Drying
 
 ### STM
 - Price: 44.83
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 45.37
+- Session Move: 1.2%
+- Session Context: After-hours: 45.37 (1.2% vs prior close) at 2026-12-28 16:10 EST
 - Volume: 2,407,400 vs 20D avg 8,225,035
 - Volume vs 20D Avg: 0.29x
 - 20D Max Volume: 15,155,100
@@ -103,8 +103,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -3.5%, 1M 12.9%, 3M -13.7%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Repair Needed
+- Live Pivot Gap: -23.5%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Constructive
@@ -143,16 +143,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Repair Needed
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 45.37 (1.2% vs prior close) at 2026-12-28 16:10 EST
 - Key Level: Pivot 59.29; needs reclaim/hold above for confirmation
 - Invalidation Level: 37.04
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Constructive; EXPMA EXPMA Not Expanded; -24.4% vs pivot; pullbacks -20.2% / -10.9% / -5.9% / -6.4%; volume Drying
 
 ### BE
 - Price: 212.42
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 213.70
+- Session Move: 0.6%
+- Session Context: After-hours: 213.70 (0.6% vs prior close) at 2026-12-28 16:16 EST
 - Volume: 4,405,600 vs 20D avg 13,544,740
 - Volume vs 20D Avg: 0.33x
 - 20D Max Volume: 41,675,900
@@ -160,8 +160,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W 0.1%, 1M 35.8%, 3M -26.4%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Repair Needed
+- Live Pivot Gap: -29.0%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -200,16 +200,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Repair Needed
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 213.70 (0.6% vs prior close) at 2026-12-28 16:16 EST
 - Key Level: Pivot 300.80; needs reclaim/hold above for confirmation
 - Invalidation Level: 136.88
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -29.4% vs pivot; pullbacks -25.2% / -26.8% / -27.0% / -9.5%; volume Drying
 
 ### MXL
 - Price: 47.25
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 46.41
+- Session Move: -1.8%
+- Session Context: After-hours: 46.41 (-1.8% vs prior close) at 2026-12-28 16:00 EST
 - Volume: 690,600 vs 20D avg 1,582,975
 - Volume vs 20D Avg: 0.44x
 - 20D Max Volume: 2,625,700
@@ -217,8 +217,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -13.8%, 1M 12.8%, 3M -49.6%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -59.0%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Pullback Watch
@@ -257,16 +257,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 46.41 (-1.8% vs prior close) at 2026-12-28 16:00 EST
 - Key Level: Pivot 113.13; needs reclaim/hold above for confirmation
 - Invalidation Level: 36.97
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Pullback Watch; EXPMA EXPMA Not Expanded; -58.2% vs pivot; pullbacks -42.7% / -41.5% / -21.5% / -16.0%; volume Drying
 
 ### AMD
 - Price: 481.10
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 483.12
+- Session Move: 0.4%
+- Session Context: After-hours: 483.12 (0.4% vs prior close) at 2026-12-28 16:15 EST
 - Volume: 9,152,000 vs 20D avg 24,849,740
 - Volume vs 20D Avg: 0.37x
 - 20D Max Volume: 35,086,000
@@ -274,8 +274,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -5.1%, 1M 16.4%, 3M -23.7%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -26.6%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Constructive
@@ -314,16 +314,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 483.12 (0.4% vs prior close) at 2026-12-28 16:15 EST
 - Key Level: Pivot 658.52; needs reclaim/hold above for confirmation
 - Invalidation Level: 370.40
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Constructive; EXPMA EXPMA Not Expanded; -26.9% vs pivot; pullbacks -33.3% / -18.0% / -9.8% / -10.2%; volume Mixed
 
 ### INTC
 - Price: 57.07
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 58.36
+- Session Move: 2.3%
+- Session Context: After-hours: 58.36 (2.3% vs prior close) at 2026-12-28 16:15 EST
 - Volume: 39,582,200 vs 20D avg 92,359,980
 - Volume vs 20D Avg: 0.43x
 - 20D Max Volume: 153,728,800
@@ -331,8 +331,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -2.6%, 1M 4.1%, 3M -53.6%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -53.7%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -371,16 +371,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 58.36 (2.3% vs prior close) at 2026-12-28 16:15 EST
 - Key Level: Pivot 126.00; needs reclaim/hold above for confirmation
 - Invalidation Level: 49.16
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -54.7% vs pivot; pullbacks -17.8% / -15.4% / -11.0% / -6.7%; volume Drying
 
 ### MU
 - Price: 760.19
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 744.66
+- Session Move: -2.0%
+- Session Context: After-hours: 744.66 (-2.0% vs prior close) at 2026-12-28 16:15 EST
 - Volume: 15,601,300 vs 20D avg 37,798,120
 - Volume vs 20D Avg: 0.41x
 - 20D Max Volume: 70,158,600
@@ -388,8 +388,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -11.6%, 1M 20.7%, 3M -29.8%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -32.8%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Pullback Watch
@@ -428,16 +428,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 744.66 (-2.0% vs prior close) at 2026-12-28 16:15 EST
 - Key Level: Pivot 1108.00; needs reclaim/hold above for confirmation
 - Invalidation Level: 548.13
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Pullback Watch; EXPMA EXPMA Not Expanded; -31.4% vs pivot; pullbacks -19.4% / -27.9% / -15.6% / -14.7%; volume Drying
 
 ### TTMI
 - Price: 68.74
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 68.48
+- Session Move: -0.4%
+- Session Context: After-hours: 68.48 (-0.4% vs prior close) at 2026-12-28 16:05 EST
 - Volume: 564,900 vs 20D avg 2,599,825
 - Volume vs 20D Avg: 0.22x
 - 20D Max Volume: 6,034,600
@@ -445,8 +445,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -7.2%, 1M 15.7%, 3M -46.8%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -50.3%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Constructive
@@ -485,16 +485,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 68.48 (-0.4% vs prior close) at 2026-12-28 16:05 EST
 - Key Level: Pivot 137.88; needs reclaim/hold above for confirmation
 - Invalidation Level: 52.66
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Constructive; EXPMA EXPMA Not Expanded; -50.1% vs pivot; pullbacks -30.8% / -23.3% / -10.4% / -12.5%; volume Drying
 
 ### LITE
 - Price: 632.33
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 633.50
+- Session Move: 0.2%
+- Session Context: After-hours: 633.50 (0.2% vs prior close) at 2026-12-28 16:10 EST
 - Volume: 1,679,500 vs 20D avg 3,733,660
 - Volume vs 20D Avg: 0.45x
 - 20D Max Volume: 5,694,700
@@ -502,8 +502,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -9.6%, 1M 29.8%, 3M -32.8%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -44.6%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Pullback Watch
@@ -542,16 +542,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 633.50 (0.2% vs prior close) at 2026-12-28 16:10 EST
 - Key Level: Pivot 1143.00; needs reclaim/hold above for confirmation
 - Invalidation Level: 430.24
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Pullback Watch; EXPMA EXPMA Not Expanded; -44.7% vs pivot; pullbacks -21.8% / -26.8% / -17.5% / -12.8%; volume Drying
 
 ### NVDA
 - Price: 141.83
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 141.58
+- Session Move: -0.2%
+- Session Context: After-hours: 141.58 (-0.2% vs prior close) at 2026-12-28 16:15 EST
 - Volume: 116,821,500 vs 20D avg 263,208,845
 - Volume vs 20D Avg: 0.44x
 - 20D Max Volume: 390,900,900
@@ -559,8 +559,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W 2.9%, 1M -8.7%, 3M -37.0%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -41.8%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -599,16 +599,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 141.58 (-0.2% vs prior close) at 2026-12-28 16:15 EST
 - Key Level: Pivot 243.37; needs reclaim/hold above for confirmation
 - Invalidation Level: 118.25
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -41.7% vs pivot; pullbacks -17.7% / -20.9% / -12.0% / -8.4%; volume Drying
 
 ### SNDK
 - Price: 87.46
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 87.61
+- Session Move: 0.2%
+- Session Context: After-hours: 87.61 (0.2% vs prior close) at 2026-12-28 16:15 EST
 - Volume: 51,508,200 vs 20D avg 109,040,900
 - Volume vs 20D Avg: 0.47x
 - 20D Max Volume: 155,570,800
@@ -616,8 +616,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -9.4%, 1M 12.2%, 3M -60.6%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -61.1%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -656,16 +656,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 87.61 (0.2% vs prior close) at 2026-12-28 16:15 EST
 - Key Level: Pivot 225.25; needs reclaim/hold above for confirmation
 - Invalidation Level: 67.02
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -61.2% vs pivot; pullbacks -9.8% / -20.8% / -14.7% / -15.0%; volume Drying
 
 ### CIEN
 - Price: 267.35
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 268.00
+- Session Move: 0.2%
+- Session Context: After-hours: 268.00 (0.2% vs prior close) at 2026-12-28 16:05 EST
 - Volume: 948,000 vs 20D avg 3,254,640
 - Volume vs 20D Avg: 0.29x
 - 20D Max Volume: 9,774,500
@@ -673,8 +673,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -10.3%, 1M 11.7%, 3M -25.1%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -41.1%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -713,16 +713,16 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 268.00 (0.2% vs prior close) at 2026-12-28 16:05 EST
 - Key Level: Pivot 454.73; needs reclaim/hold above for confirmation
 - Invalidation Level: 216.87
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -41.2% vs pivot; pullbacks -17.6% / -24.4% / -25.0% / -11.5%; volume Drying
 
 ### LABU
 - Price: 233.76
-- Session Price: Data Missing
-- Session Move: Data Missing
-- Session Context: No current extended-hours data
+- Session Price: 225.50
+- Session Move: -3.5%
+- Session Context: After-hours: 225.50 (-3.5% vs prior close) at 2026-12-28 16:00 EST
 - Volume: 95,500 vs 20D avg 246,050
 - Volume vs 20D Avg: 0.39x
 - 20D Max Volume: 333,300
@@ -730,8 +730,8 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Relative Strength: 1W -6.4%, 1M -1.1%, 3M -7.4%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Data Missing
-- Live Pivot Gap: Data Missing
+- Live Status: Trend Break
+- Live Pivot Gap: -20.1%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -770,7 +770,7 @@ Note: Generated after the regular-session open; treat this as a pre-market-forma
 - Support Basis: 20D low excluding latest bar
 - Status: Early Warning
 - Classification: Repair Needed
-- Current Session Context: No current extended-hours data
+- Current Session Context: After-hours: 225.50 (-3.5% vs prior close) at 2026-12-28 16:00 EST
 - Key Level: Pivot 282.10; needs reclaim/hold above for confirmation
 - Invalidation Level: 212.00
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -17.1% vs pivot; pullbacks -26.1% / -17.7% / -22.0% / -13.5%; volume Drying
