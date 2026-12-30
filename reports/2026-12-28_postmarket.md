@@ -1,6 +1,6 @@
 # Postmarket Timing Report - 2026-12-28
 
-Generated: 2026-12-29 03:56 UTC / 2026-12-28 22:56 EST
+Generated: 2026-12-30 02:06 UTC / 2026-12-29 21:06 EST
 
 This is a research report only, not financial advice.
 
@@ -28,7 +28,7 @@ This is a research report only, not financial advice.
 | MXL | Repair Only | Trend Fail / No Trend / Pivot -59.0% / Volume Drying / Tightness Improving | Pivot 113.13; needs reclaim/hold above for confirmation | 40.99 |
 
 ## Classification
-- Repair Needed: AVGO (50, Repair Needed), INTC (35, Trend Break), STM (35, Repair Needed), BE (35, Repair Needed), MXL (32, Trend Break), AMD (31, Repair Needed), TTMI (25, Trend Break), LITE (25, Trend Break), LABU (21, Trend Break), MU (20, Trend Break), NVDA (20, Trend Break), SNDK (20, Trend Break), CIEN (20, Trend Break)
+- Repair Needed: AVGO (57, Repair Needed), INTC (35, Trend Break), STM (35, Repair Needed), BE (35, Repair Needed), MXL (32, Trend Break), AMD (31, Repair Needed), TTMI (25, Trend Break), LITE (25, Trend Break), LABU (21, Trend Break), MU (20, Trend Break), NVDA (20, Trend Break), SNDK (20, Trend Break), CIEN (20, Trend Break)
 
 ## Focus Stock Analysis
 
@@ -36,10 +36,10 @@ This is a research report only, not financial advice.
 
 ### AVGO
 - Price: 404.12
-- Session Price: 404.99
-- Session Move: 0.2%
-- Session Context: Closed: 404.99 (0.2% vs prior close) at 2026-12-28 19:55 EST
-- Volume: 15,866,900 vs 20D avg 33,721,835
+- Session Price: 399.01
+- Session Move: -1.3%
+- Session Context: Closed: 399.01 (-1.3% vs prior close) at 2026-12-29 19:55 EST
+- Volume: 15,926,100 vs 20D avg 33,724,795
 - Volume vs 20D Avg: 0.47x
 - 20D Max Volume: 100,368,800
 - Volume vs 20D Max: 0.16x
@@ -47,7 +47,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Repair Needed
-- Live Pivot Gap: 0.5%
+- Live Pivot Gap: -1.0%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Bullish Expansion
@@ -72,10 +72,10 @@ This is a research report only, not financial advice.
 - MA Stack Age: 0
 - Extension from 20DMA: 13.7%
 - Pivot Gap: 0.3%
-- Timing Score: 50/100
+- Timing Score: 57/100
 - Setup Quality: 17/35
 - Breakout Readiness: 16/30
-- Volume / Demand: 9/20
+- Volume / Demand: 16/20
 - Entry Risk: 8/15
 - Pullback Sequence: -11.4% / -24.7% / -13.1% / -6.0%
 - Pullback Volume Detail: -11.4% vol 1.01x avg20 / 1.01x prior | -24.7% vol 1.14x avg20 / 1.28x prior | -13.1% vol 0.66x avg20 / 0.66x prior | -6.0% vol 0.81x avg20 / 0.72x prior
@@ -86,17 +86,17 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Repair Needed
 - Classification: Repair Needed
-- Current Session Context: Closed: 404.99 (0.2% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 399.01 (-1.3% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Hold above pivot 403.00
 - Invalidation Level: 300.75
 - Comment: Trend gate fail; No Trend; MA MA Bullish Expansion; short MA Bullish Expansion; EXPMA EXPMA Bullish Expansion; 0.3% vs pivot; pullbacks -11.4% / -24.7% / -13.1% / -6.0%; volume Drying
 
 ### INTC
 - Price: 58.44
-- Session Price: 58.45
-- Session Move: 0.0%
-- Session Context: Closed: 58.45 (0.0% vs prior close) at 2026-12-28 19:55 EST
-- Volume: 70,555,700 vs 20D avg 92,059,060
+- Session Price: 57.57
+- Session Move: -1.5%
+- Session Context: Closed: 57.57 (-1.5% vs prior close) at 2026-12-29 19:55 EST
+- Volume: 70,811,900 vs 20D avg 92,071,870
 - Volume vs 20D Avg: 0.77x
 - 20D Max Volume: 153,728,800
 - Volume vs 20D Max: 0.46x
@@ -104,7 +104,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -53.6%
+- Live Pivot Gap: -54.3%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -143,16 +143,16 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 58.45 (0.0% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 57.57 (-1.5% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Pivot 126.00; needs reclaim/hold above for confirmation
 - Invalidation Level: 51.28
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -53.6% vs pivot; pullbacks -17.8% / -15.4% / -11.0% / -6.7%; volume Drying
 
 ### STM
 - Price: 45.38
-- Session Price: 44.79
-- Session Move: -1.3%
-- Session Context: Closed: 44.79 (-1.3% vs prior close) at 2026-12-28 19:15 EST
+- Session Price: 44.73
+- Session Move: -1.4%
+- Session Context: Closed: 44.73 (-1.4% vs prior close) at 2026-12-29 19:50 EST
 - Volume: 4,218,800 vs 20D avg 8,035,765
 - Volume vs 20D Avg: 0.53x
 - 20D Max Volume: 15,155,100
@@ -161,7 +161,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Repair Needed
-- Live Pivot Gap: -24.5%
+- Live Pivot Gap: -24.6%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Constructive
@@ -200,25 +200,25 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Repair Needed
 - Classification: Repair Needed
-- Current Session Context: Closed: 44.79 (-1.3% vs prior close) at 2026-12-28 19:15 EST
+- Current Session Context: Closed: 44.73 (-1.4% vs prior close) at 2026-12-29 19:50 EST
 - Key Level: Pivot 59.29; needs reclaim/hold above for confirmation
 - Invalidation Level: 39.46
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Constructive; EXPMA EXPMA Not Expanded; -23.5% vs pivot; pullbacks -20.2% / -10.9% / -5.9% / -6.4%; volume Drying
 
 ### BE
 - Price: 214.14
-- Session Price: 214.73
-- Session Move: 0.3%
-- Session Context: Closed: 214.73 (0.3% vs prior close) at 2026-12-28 19:55 EST
-- Volume: 5,779,100 vs 20D avg 13,329,390
-- Volume vs 20D Avg: 0.43x
+- Session Price: 209.00
+- Session Move: -2.4%
+- Session Context: Closed: 209.00 (-2.4% vs prior close) at 2026-12-29 19:55 EST
+- Volume: 5,808,500 vs 20D avg 13,330,860
+- Volume vs 20D Avg: 0.44x
 - 20D Max Volume: 41,675,900
 - Volume vs 20D Max: 0.14x
 - Relative Strength: 1W 0.6%, 1M 40.1%, 3M -18.5%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Repair Needed
-- Live Pivot Gap: -28.6%
+- Live Pivot Gap: -30.5%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Bullish Expansion
@@ -249,7 +249,7 @@ This is a research report only, not financial advice.
 - Volume / Demand: 16/20
 - Entry Risk: 4/15
 - Pullback Sequence: -25.2% / -26.8% / -27.0% / -9.5%
-- Pullback Volume Detail: -25.2% vol 1.16x avg20 / 0.73x prior | -26.8% vol 1.50x avg20 / 1.33x prior | -27.0% vol 0.95x avg20 / 0.60x prior | -9.5% vol 0.63x avg20 / 0.72x prior
+- Pullback Volume Detail: -25.2% vol 1.16x avg20 / 0.73x prior | -26.8% vol 1.50x avg20 / 1.33x prior | -27.0% vol 0.94x avg20 / 0.60x prior | -9.5% vol 0.63x avg20 / 0.72x prior
 - VCP Volume State: Drying
 - Tightness: Improving
 - Pivot: 300.80
@@ -257,16 +257,16 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Repair Needed
 - Classification: Repair Needed
-- Current Session Context: Closed: 214.73 (0.3% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 209.00 (-2.4% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Pivot 300.80; needs reclaim/hold above for confirmation
 - Invalidation Level: 153.11
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Bullish Expansion; EXPMA EXPMA Not Expanded; -28.8% vs pivot; pullbacks -25.2% / -26.8% / -27.0% / -9.5%; volume Drying
 
 ### MXL
 - Price: 46.41
-- Session Price: 46.10
-- Session Move: -0.7%
-- Session Context: Closed: 46.10 (-0.7% vs prior close) at 2026-12-28 19:45 EST
+- Session Price: 44.92
+- Session Move: -3.2%
+- Session Context: Closed: 44.92 (-3.2% vs prior close) at 2026-12-29 19:55 EST
 - Volume: 999,600 vs 20D avg 1,584,950
 - Volume vs 20D Avg: 0.63x
 - 20D Max Volume: 2,625,700
@@ -275,7 +275,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -59.3%
+- Live Pivot Gap: -60.3%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Pullback Watch
@@ -314,25 +314,25 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 46.10 (-0.7% vs prior close) at 2026-12-28 19:45 EST
+- Current Session Context: Closed: 44.92 (-3.2% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Pivot 113.13; needs reclaim/hold above for confirmation
 - Invalidation Level: 40.99
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Pullback Watch; EXPMA EXPMA Not Expanded; -59.0% vs pivot; pullbacks -42.7% / -41.5% / -21.5% / -18.2%; volume Drying
 
 ### AMD
 - Price: 484.13
-- Session Price: 485.25
-- Session Move: 0.2%
-- Session Context: Closed: 485.25 (0.2% vs prior close) at 2026-12-28 19:55 EST
-- Volume: 14,700,800 vs 20D avg 24,468,320
+- Session Price: 477.60
+- Session Move: -1.3%
+- Session Context: Closed: 477.60 (-1.3% vs prior close) at 2026-12-29 19:55 EST
+- Volume: 14,774,800 vs 20D avg 24,472,020
 - Volume vs 20D Avg: 0.60x
 - 20D Max Volume: 35,086,000
 - Volume vs 20D Max: 0.42x
 - Relative Strength: 1W -5.6%, 1M 19.2%, 3M -20.4%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
-- Live Status: Repair Needed
-- Live Pivot Gap: -26.3%
+- Live Status: Trend Break
+- Live Pivot Gap: -27.5%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Constructive
@@ -371,16 +371,16 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Repair Needed
 - Classification: Repair Needed
-- Current Session Context: Closed: 485.25 (0.2% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 477.60 (-1.3% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Pivot 658.52; needs reclaim/hold above for confirmation
 - Invalidation Level: 398.59
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Constructive; EXPMA EXPMA Not Expanded; -26.5% vs pivot; pullbacks -33.3% / -18.0% / -9.8% / -10.2%; volume Mixed
 
 ### TTMI
 - Price: 68.48
-- Session Price: 68.16
-- Session Move: -0.5%
-- Session Context: Closed: 68.16 (-0.5% vs prior close) at 2026-12-28 19:45 EST
+- Session Price: 66.72
+- Session Move: -2.6%
+- Session Context: Closed: 66.72 (-2.6% vs prior close) at 2026-12-29 18:15 EST
 - Volume: 1,808,400 vs 20D avg 2,549,115
 - Volume vs 20D Avg: 0.71x
 - 20D Max Volume: 6,034,600
@@ -389,7 +389,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -50.6%
+- Live Pivot Gap: -51.6%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Pullback Watch
@@ -428,16 +428,16 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 68.16 (-0.5% vs prior close) at 2026-12-28 19:45 EST
+- Current Session Context: Closed: 66.72 (-2.6% vs prior close) at 2026-12-29 18:15 EST
 - Key Level: Pivot 137.88; needs reclaim/hold above for confirmation
 - Invalidation Level: 58.00
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Pullback Watch; EXPMA EXPMA Not Expanded; -50.3% vs pivot; pullbacks -30.8% / -23.3% / -10.4% / -14.5%; volume Drying
 
 ### LITE
 - Price: 633.54
-- Session Price: 635.61
-- Session Move: 0.3%
-- Session Context: Closed: 635.61 (0.3% vs prior close) at 2026-12-28 19:55 EST
+- Session Price: 625.75
+- Session Move: -1.2%
+- Session Context: Closed: 625.75 (-1.2% vs prior close) at 2026-12-29 19:45 EST
 - Volume: 2,680,100 vs 20D avg 3,738,540
 - Volume vs 20D Avg: 0.72x
 - 20D Max Volume: 5,694,700
@@ -446,7 +446,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -44.4%
+- Live Pivot Gap: -45.3%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Pullback Watch
@@ -485,16 +485,16 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 635.61 (0.3% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 625.75 (-1.2% vs prior close) at 2026-12-29 19:45 EST
 - Key Level: Pivot 1143.00; needs reclaim/hold above for confirmation
 - Invalidation Level: 486.01
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Pullback Watch; EXPMA EXPMA Not Expanded; -44.6% vs pivot; pullbacks -21.8% / -26.8% / -17.5% / -13.5%; volume Drying
 
 ### LABU
 - Price: 225.09
-- Session Price: 225.79
-- Session Move: 0.3%
-- Session Context: Closed: 225.79 (0.3% vs prior close) at 2026-12-28 19:55 EST
+- Session Price: 223.00
+- Session Move: -0.9%
+- Session Context: Closed: 223.00 (-0.9% vs prior close) at 2026-12-29 18:15 EST
 - Volume: 254,100 vs 20D avg 250,670
 - Volume vs 20D Avg: 1.01x
 - 20D Max Volume: 333,300
@@ -503,7 +503,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -20.0%
+- Live Pivot Gap: -21.0%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Short-Term Weakening
@@ -542,25 +542,25 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 225.79 (0.3% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 223.00 (-0.9% vs prior close) at 2026-12-29 18:15 EST
 - Key Level: Pivot 282.10; needs reclaim/hold above for confirmation
 - Invalidation Level: 220.00
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -20.2% vs pivot; pullbacks -26.1% / -17.7% / -22.0% / -13.5%; volume Drying
 
 ### MU
 - Price: 746.26
-- Session Price: 747.91
-- Session Move: 0.2%
-- Session Context: Closed: 747.91 (0.2% vs prior close) at 2026-12-28 19:55 EST
-- Volume: 24,139,400 vs 20D avg 37,659,845
-- Volume vs 20D Avg: 0.64x
+- Session Price: 712.70
+- Session Move: -4.5%
+- Session Context: Closed: 712.70 (-4.5% vs prior close) at 2026-12-29 19:55 EST
+- Volume: 24,320,000 vs 20D avg 37,668,875
+- Volume vs 20D Avg: 0.65x
 - 20D Max Volume: 70,158,600
-- Volume vs 20D Max: 0.34x
+- Volume vs 20D Max: 0.35x
 - Relative Strength: 1W -7.5%, 1M 24.1%, 3M -29.2%
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -32.5%
+- Live Pivot Gap: -35.7%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Short-Term Weakening
@@ -599,17 +599,17 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 747.91 (0.2% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 712.70 (-4.5% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Pivot 1108.00; needs reclaim/hold above for confirmation
 - Invalidation Level: 607.27
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -32.6% vs pivot; pullbacks -19.4% / -27.9% / -15.6% / -17.3%; volume Drying
 
 ### NVDA
 - Price: 141.85
-- Session Price: 141.81
-- Session Move: -0.0%
-- Session Context: Closed: 141.81 (-0.0% vs prior close) at 2026-12-28 19:55 EST
-- Volume: 140,549,200 vs 20D avg 260,948,325
+- Session Price: 139.84
+- Session Move: -1.4%
+- Session Context: Closed: 139.84 (-1.4% vs prior close) at 2026-12-29 19:55 EST
+- Volume: 141,822,800 vs 20D avg 261,012,005
 - Volume vs 20D Avg: 0.54x
 - 20D Max Volume: 390,900,900
 - Volume vs 20D Max: 0.36x
@@ -617,7 +617,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -41.7%
+- Live Pivot Gap: -42.5%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Neutral / Entangled
@@ -656,17 +656,17 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 141.81 (-0.0% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 139.84 (-1.4% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Pivot 243.37; needs reclaim/hold above for confirmation
 - Invalidation Level: 118.25
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Neutral / Entangled; EXPMA EXPMA Not Expanded; -41.7% vs pivot; pullbacks -17.7% / -20.9% / -12.0% / -8.4%; volume Drying
 
 ### SNDK
 - Price: 87.70
-- Session Price: 87.85
-- Session Move: 0.2%
-- Session Context: Closed: 87.85 (0.2% vs prior close) at 2026-12-28 19:55 EST
-- Volume: 72,809,700 vs 20D avg 107,784,975
+- Session Price: 86.39
+- Session Move: -1.5%
+- Session Context: Closed: 86.39 (-1.5% vs prior close) at 2026-12-29 19:55 EST
+- Volume: 73,406,600 vs 20D avg 107,814,820
 - Volume vs 20D Avg: 0.68x
 - 20D Max Volume: 155,570,800
 - Volume vs 20D Max: 0.47x
@@ -674,7 +674,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -61.0%
+- Live Pivot Gap: -61.6%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Short-Term Weakening
@@ -713,16 +713,16 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 87.85 (0.2% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 86.39 (-1.5% vs prior close) at 2026-12-29 19:55 EST
 - Key Level: Pivot 225.25; needs reclaim/hold above for confirmation
 - Invalidation Level: 77.10
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -61.1% vs pivot; pullbacks -9.8% / -20.8% / -14.7% / -15.9%; volume Drying
 
 ### CIEN
 - Price: 266.31
-- Session Price: 266.00
-- Session Move: -0.1%
-- Session Context: Closed: 266.00 (-0.1% vs prior close) at 2026-12-28 19:55 EST
+- Session Price: 262.00
+- Session Move: -1.6%
+- Session Context: Closed: 262.00 (-1.6% vs prior close) at 2026-12-29 19:30 EST
 - Volume: 1,785,000 vs 20D avg 3,262,265
 - Volume vs 20D Avg: 0.55x
 - 20D Max Volume: 9,774,500
@@ -731,7 +731,7 @@ This is a research report only, not financial advice.
 - Long Trend Gate: Fail
 - Setup Trend: Broken
 - Live Status: Trend Break
-- Live Pivot Gap: -41.5%
+- Live Pivot Gap: -42.4%
 - Trend Age: 0 trading days
 - Trend Phase: No Trend
 - Short MA State: Pullback Watch
@@ -770,7 +770,7 @@ This is a research report only, not financial advice.
 - Support Basis: 20D low excluding latest bar
 - Status: Trend Break
 - Classification: Repair Needed
-- Current Session Context: Closed: 266.00 (-0.1% vs prior close) at 2026-12-28 19:55 EST
+- Current Session Context: Closed: 262.00 (-1.6% vs prior close) at 2026-12-29 19:30 EST
 - Key Level: Pivot 454.73; needs reclaim/hold above for confirmation
 - Invalidation Level: 227.40
 - Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Pullback Watch; EXPMA EXPMA Not Expanded; -41.4% vs pivot; pullbacks -17.6% / -24.4% / -25.0% / -13.7%; volume Drying
