@@ -1,0 +1,781 @@
+# Postmarket Timing Report - 2026-12-31
+
+Generated: 2027-01-02 02:09 UTC / 2027-01-01 21:09 EST
+
+This is a research report only, not financial advice.
+
+
+## Market Regime
+- QQQ: 662.52 (above 20DMA, below 50DMA, below 200DMA)
+- SOXX: 135.67 (below 20DMA, below 50DMA, below 200DMA)
+- SMH: 431.04 (below 20DMA, below 50DMA, below 200DMA)
+
+## Today's Core Attention
+- Repair needed: AVGO, STM, INTC, AMD. Need trend/structure repair before becoming actionable.
+
+## Daily Guide
+- Bias: Defend
+- Actionable / watch count: 0
+- Repair needed count: 13
+- Confirmation source: daily close and daily volume; pre/after-market prices are context only.
+
+| Ticker | Action | Setup | Trigger | Risk |
+|---|---|---|---|---|
+| AVGO | Repair Only | Trend Fail / No Trend / Pivot -4.6% / Volume Drying / Tightness Messy | Pivot 405.65; needs reclaim/hold above for confirmation | 300.75 |
+| STM | Repair Only | Trend Fail / No Trend / Pivot -25.4% / Volume Drying / Tightness Improving | Pivot 59.29; needs reclaim/hold above for confirmation | 39.46 |
+| INTC | Repair Only | Trend Fail / No Trend / Pivot -53.0% / Volume Drying / Tightness Improving | Pivot 118.20; needs reclaim/hold above for confirmation | 51.28 |
+| AMD | Repair Only | Trend Fail / No Trend / Pivot -29.2% / Volume Drying / Tightness Improving | Pivot 658.52; needs reclaim/hold above for confirmation | 402.69 |
+| NVDA | Repair Only | Trend Fail / No Trend / Pivot -44.6% / Volume Drying / Tightness Improving | Pivot 243.37; needs reclaim/hold above for confirmation | 118.25 |
+
+## Classification
+- Repair Needed: AVGO (54, Repair Needed), STM (41, Repair Needed), INTC (39, Trend Break), AMD (39, Trend Break), NVDA (39, Trend Break), BE (39, Repair Needed), MU (35, Trend Break), SNDK (35, Trend Break), MXL (35, Trend Break), CIEN (22, Trend Break), TTMI (20, Trend Break), LITE (20, Trend Break), LABU (9, Trend Break)
+
+## Focus Stock Analysis
+
+## Full Watchlist Detail
+
+### AVGO
+- Price: 386.85
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 14,154,300 vs 20D avg 31,929,385
+- Volume vs 20D Avg: 0.44x
+- 20D Max Volume: 100,368,800
+- Volume vs 20D Max: 0.14x
+- Relative Strength: 1W -3.2%, 1M 13.2%, 3M 12.6%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Pullback Watch
+- Short MA Spread: 8.8%
+- MA Expansion State: MA Bullish Expansion
+- MA Expansion Start: 2026-12-22
+- MA Expansion Age: 7
+- MA Expansion Break: Intact
+- MA Break Reason: Stack intact
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Pullback Watch
+- EXPMA Spread: 10.6%
+- EXPMA Stack Age: 7
+- EXPMA Start: 2026-12-22
+- EXPMA Expansion Break: Intact
+- EXPMA Break Reason: Stack intact
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: 0.0%
+- Gain MA to Now: -0.5%
+- Gain EXPMA to Now: -0.5%
+- Days Above 50DMA: 14
+- MA Stack Age: 0
+- Extension from 20DMA: 6.3%
+- Pivot Gap: -4.6%
+- Timing Score: 54/100
+- Setup Quality: 21/35
+- Breakout Readiness: 7/30
+- Volume / Demand: 16/20
+- Entry Risk: 10/15
+- Pullback Sequence: -11.4% / -24.7% / -13.1% / -6.0%
+- Pullback Volume Detail: -11.4% vol 1.07x avg20 / 1.01x prior | -24.7% vol 1.21x avg20 / 1.28x prior | -13.1% vol 0.70x avg20 / 0.66x prior | -6.0% vol 0.86x avg20 / 0.72x prior
+- VCP Volume State: Drying
+- Tightness: Messy
+- Pivot: 405.65
+- Support: 300.75
+- Support Basis: 20D low excluding latest bar
+- Status: Repair Needed
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 405.65; needs reclaim/hold above for confirmation
+- Invalidation Level: 300.75
+- Comment: Trend gate fail; No Trend; MA MA Bullish Expansion; short MA Pullback Watch; EXPMA EXPMA Pullback Watch; -4.6% vs pivot; pullbacks -11.4% / -24.7% / -13.1% / -6.0%; volume Drying
+
+### STM
+- Price: 44.22
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 4,754,900 vs 20D avg 7,528,200
+- Volume vs 20D Avg: 0.63x
+- 20D Max Volume: 15,155,100
+- Volume vs 20D Max: 0.31x
+- Relative Strength: 1W -2.3%, 1M 1.7%, 3M -17.3%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: 2.8%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -2.0%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA20 <= EMA30
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 10
+- MA Stack Age: 0
+- Extension from 20DMA: 1.7%
+- Pivot Gap: -25.4%
+- Timing Score: 41/100
+- Setup Quality: 19/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 6/15
+- Pullback Sequence: -10.9% / -5.9% / -6.4% / -4.1%
+- Pullback Volume Detail: -10.9% vol 1.26x avg20 / 0.81x prior | -5.9% vol 0.94x avg20 / 0.74x prior | -6.4% vol 0.96x avg20 / 0.83x prior | -4.1% vol 0.56x avg20 / 0.78x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 59.29
+- Support: 39.46
+- Support Basis: 20D low excluding latest bar
+- Status: Repair Needed
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 59.29; needs reclaim/hold above for confirmation
+- Invalidation Level: 39.46
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -25.4% vs pivot; pullbacks -10.9% / -5.9% / -6.4% / -4.1%; volume Drying
+
+### INTC
+- Price: 55.52
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 57,490,700 vs 20D avg 84,587,840
+- Volume vs 20D Avg: 0.68x
+- 20D Max Volume: 153,728,800
+- Volume vs 20D Max: 0.37x
+- Relative Strength: 1W -4.3%, 1M -11.2%, 3M -53.7%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: 0.8%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -16.1%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -1.9%
+- Pivot Gap: -53.0%
+- Timing Score: 39/100
+- Setup Quality: 14/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 9/15
+- Pullback Sequence: -15.4% / -11.0% / -6.7% / -6.7%
+- Pullback Volume Detail: -15.4% vol 1.08x avg20 / 0.79x prior | -11.0% vol 1.03x avg20 / 0.97x prior | -6.7% vol 0.91x avg20 / 0.78x prior | -6.7% vol 0.72x avg20 / 0.89x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 118.20
+- Support: 51.28
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 118.20; needs reclaim/hold above for confirmation
+- Invalidation Level: 51.28
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -53.0% vs pivot; pullbacks -15.4% / -11.0% / -6.7% / -6.7%; volume Drying
+
+### AMD
+- Price: 466.37
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 15,765,300 vs 20D avg 22,375,315
+- Volume vs 20D Avg: 0.70x
+- 20D Max Volume: 35,086,000
+- Volume vs 20D Max: 0.45x
+- Relative Strength: 1W -4.4%, 1M 0.6%, 3M -24.3%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: 3.5%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -2.3%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA20 <= EMA30
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: 1.3%
+- Pivot Gap: -29.2%
+- Timing Score: 39/100
+- Setup Quality: 19/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 4/15
+- Pullback Sequence: -18.0% / -9.8% / -10.2% / -6.7%
+- Pullback Volume Detail: -18.0% vol 1.16x avg20 / 0.61x prior | -9.8% vol 1.14x avg20 / 0.98x prior | -10.2% vol 1.19x avg20 / 0.96x prior | -6.7% vol 0.57x avg20 / 0.61x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 658.52
+- Support: 402.69
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 658.52; needs reclaim/hold above for confirmation
+- Invalidation Level: 402.69
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -29.2% vs pivot; pullbacks -18.0% / -9.8% / -10.2% / -6.7%; volume Drying
+
+### NVDA
+- Price: 134.85
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 140,789,800 vs 20D avg 246,640,530
+- Volume vs 20D Avg: 0.57x
+- 20D Max Volume: 390,900,900
+- Volume vs 20D Max: 0.36x
+- Relative Strength: 1W -4.2%, 1M -13.9%, 3M -41.6%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: 3.3%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -15.7%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA10 <= EMA20
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: 0.1%
+- Pivot Gap: -44.6%
+- Timing Score: 39/100
+- Setup Quality: 19/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 4/15
+- Pullback Sequence: -20.9% / -12.0% / -8.4% / -6.7%
+- Pullback Volume Detail: -20.9% vol 1.12x avg20 / 0.74x prior | -12.0% vol 1.11x avg20 / 1.02x prior | -8.4% vol 0.87x avg20 / 0.73x prior | -6.7% vol 0.56x avg20 / 0.73x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 243.37
+- Support: 118.25
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 243.37; needs reclaim/hold above for confirmation
+- Invalidation Level: 118.25
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -44.6% vs pivot; pullbacks -20.9% / -12.0% / -8.4% / -6.7%; volume Drying
+
+### BE
+- Price: 205.54
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 5,479,700 vs 20D avg 10,041,455
+- Volume vs 20D Avg: 0.55x
+- 20D Max Volume: 15,979,900
+- Volume vs 20D Max: 0.34x
+- Relative Strength: 1W -5.5%, 1M -9.5%, 3M -26.0%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: 4.2%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: 0.6%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA30 <= EMA60
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 10
+- MA Stack Age: 0
+- Extension from 20DMA: 1.9%
+- Pivot Gap: -31.7%
+- Timing Score: 39/100
+- Setup Quality: 19/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 4/15
+- Pullback Sequence: -26.8% / -27.0% / -9.5% / -8.5%
+- Pullback Volume Detail: -26.8% vol 2.00x avg20 / 1.33x prior | -27.0% vol 1.25x avg20 / 0.60x prior | -9.5% vol 0.84x avg20 / 0.72x prior | -8.5% vol 0.59x avg20 / 0.75x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 300.80
+- Support: 170.91
+- Support Basis: 20D low excluding latest bar
+- Status: Repair Needed
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 300.80; needs reclaim/hold above for confirmation
+- Invalidation Level: 170.91
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -31.7% vs pivot; pullbacks -26.8% / -27.0% / -9.5% / -8.5%; volume Drying
+
+### MU
+- Price: 680.03
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 26,664,600 vs 20D avg 36,119,595
+- Volume vs 20D Avg: 0.74x
+- 20D Max Volume: 70,158,600
+- Volume vs 20D Max: 0.38x
+- Relative Strength: 1W -11.8%, 1M -7.0%, 3M -38.0%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: -3.6%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -9.4%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -8.9%
+- Pivot Gap: -37.6%
+- Timing Score: 35/100
+- Setup Quality: 10/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 9/15
+- Pullback Sequence: -27.9% / -15.6% / -14.7% / -14.2%
+- Pullback Volume Detail: -27.9% vol 1.31x avg20 / 1.54x prior | -15.6% vol 0.94x avg20 / 0.83x prior | -14.7% vol 1.26x avg20 / 1.12x prior | -14.2% vol 0.67x avg20 / 0.65x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 1089.22
+- Support: 653.88
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 1089.22; needs reclaim/hold above for confirmation
+- Invalidation Level: 653.88
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -37.6% vs pivot; pullbacks -27.9% / -15.6% / -14.7% / -14.2%; volume Drying
+
+### SNDK
+- Price: 83.77
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 68,844,400 vs 20D avg 98,166,500
+- Volume vs 20D Avg: 0.70x
+- 20D Max Volume: 155,570,800
+- Volume vs 20D Max: 0.44x
+- Relative Strength: 1W -4.1%, 1M -10.8%, 3M -62.5%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: -3.9%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -26.1%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -6.6%
+- Pivot Gap: -61.3%
+- Timing Score: 35/100
+- Setup Quality: 10/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 9/15
+- Pullback Sequence: -20.8% / -14.7% / -15.0% / -9.5%
+- Pullback Volume Detail: -20.8% vol 1.19x avg20 / 0.82x prior | -14.7% vol 0.99x avg20 / 0.84x prior | -15.0% vol 1.09x avg20 / 1.06x prior | -9.5% vol 0.64x avg20 / 0.68x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 216.66
+- Support: 82.11
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 216.66; needs reclaim/hold above for confirmation
+- Invalidation Level: 82.11
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -61.3% vs pivot; pullbacks -20.8% / -14.7% / -15.0% / -9.5%; volume Drying
+
+### MXL
+- Price: 42.98
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 1,219,300 vs 20D avg 1,461,350
+- Volume vs 20D Avg: 0.83x
+- 20D Max Volume: 2,564,000
+- Volume vs 20D Max: 0.48x
+- Relative Strength: 1W -13.0%, 1M -13.2%, 3M -53.3%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: -2.9%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -18.4%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -7.8%
+- Pivot Gap: -62.0%
+- Timing Score: 35/100
+- Setup Quality: 10/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 9/15
+- Pullback Sequence: -42.7% / -41.5% / -21.5% / -22.8%
+- Pullback Volume Detail: -42.7% vol 2.64x avg20 / 0.89x prior | -41.5% vol 1.73x avg20 / 0.73x prior | -21.5% vol 1.15x avg20 / 0.74x prior | -22.8% vol 0.94x avg20 / 0.83x prior
+- VCP Volume State: Drying
+- Tightness: Improving
+- Pivot: 113.13
+- Support: 40.99
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 113.13; needs reclaim/hold above for confirmation
+- Invalidation Level: 40.99
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -62.0% vs pivot; pullbacks -42.7% / -41.5% / -21.5% / -22.8%; volume Drying
+
+### CIEN
+- Price: 254.40
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 1,873,600 vs 20D avg 3,080,020
+- Volume vs 20D Avg: 0.61x
+- 20D Max Volume: 9,774,500
+- Volume vs 20D Max: 0.19x
+- Relative Strength: 1W -7.3%, 1M -14.1%, 3M -32.9%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: -2.1%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -10.8%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -5.2%
+- Pivot Gap: -44.1%
+- Timing Score: 22/100
+- Setup Quality: 0/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 6/15
+- Pullback Sequence: -17.6% / -24.4% / -25.0% / -16.8%
+- Pullback Volume Detail: -17.6% vol 0.90x avg20 / 0.76x prior | -24.4% vol 1.05x avg20 / 1.24x prior | -25.0% vol 1.06x avg20 / 1.13x prior | -16.8% vol 0.56x avg20 / 0.45x prior
+- VCP Volume State: Drying
+- Tightness: Messy
+- Pivot: 454.73
+- Support: 227.40
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 454.73; needs reclaim/hold above for confirmation
+- Invalidation Level: 227.40
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -44.1% vs pivot; pullbacks -17.6% / -24.4% / -25.0% / -16.8%; volume Drying
+
+### TTMI
+- Price: 66.14
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 2,119,700 vs 20D avg 2,353,465
+- Volume vs 20D Avg: 0.90x
+- 20D Max Volume: 6,034,600
+- Volume vs 20D Max: 0.35x
+- Relative Strength: 1W -4.8%, 1M -9.5%, 3M -47.7%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: 1.4%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -14.9%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -0.6%
+- Pivot Gap: -51.5%
+- Timing Score: 20/100
+- Setup Quality: 0/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 4/15
+- Pullback Sequence: -30.8% / -23.3% / -10.4% / -16.5%
+- Pullback Volume Detail: -30.8% vol 2.31x avg20 / 1.60x prior | -23.3% vol 1.14x avg20 / 0.65x prior | -10.4% vol 1.00x avg20 / 0.91x prior | -16.5% vol 0.68x avg20 / 0.54x prior
+- VCP Volume State: Drying
+- Tightness: Messy
+- Pivot: 136.41
+- Support: 58.00
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 136.41; needs reclaim/hold above for confirmation
+- Invalidation Level: 58.00
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -51.5% vs pivot; pullbacks -30.8% / -23.3% / -10.4% / -16.5%; volume Drying
+
+### LITE
+- Price: 605.44
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 2,651,800 vs 20D avg 3,374,415
+- Volume vs 20D Avg: 0.79x
+- 20D Max Volume: 5,014,200
+- Volume vs 20D Max: 0.53x
+- Relative Strength: 1W -6.0%, 1M 4.3%, 3M -42.1%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: 1.6%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -7.4%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -1.4%
+- Pivot Gap: -47.0%
+- Timing Score: 20/100
+- Setup Quality: 0/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 16/20
+- Entry Risk: 4/15
+- Pullback Sequence: -21.8% / -26.8% / -17.5% / -14.9%
+- Pullback Volume Detail: -21.8% vol 1.33x avg20 / 0.56x prior | -26.8% vol 1.57x avg20 / 1.18x prior | -17.5% vol 1.12x avg20 / 0.78x prior | -14.9% vol 0.84x avg20 / 0.73x prior
+- VCP Volume State: Drying
+- Tightness: Messy
+- Pivot: 1143.00
+- Support: 524.03
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 1143.00; needs reclaim/hold above for confirmation
+- Invalidation Level: 524.03
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -47.0% vs pivot; pullbacks -21.8% / -26.8% / -17.5% / -14.9%; volume Drying
+
+### LABU
+- Price: 210.90
+- Session Price: Data Missing
+- Session Move: Data Missing
+- Session Context: No current extended-hours data
+- Volume: 225,300 vs 20D avg 254,050
+- Volume vs 20D Avg: 0.89x
+- 20D Max Volume: 390,800
+- Volume vs 20D Max: 0.58x
+- Relative Strength: 1W -9.8%, 1M -16.7%, 3M -15.5%
+- Long Trend Gate: Fail
+- Setup Trend: Broken
+- Live Status: Data Missing
+- Live Pivot Gap: Data Missing
+- Trend Age: 0 trading days
+- Trend Phase: No Trend
+- Short MA State: Short-Term Weakening
+- Short MA Spread: -6.7%
+- MA Expansion State: MA Not Expanded
+- MA Expansion Start: Data Missing
+- MA Expansion Age: 0
+- MA Expansion Break: Not Expanded
+- MA Break Reason: MA5 <= MA10
+- MA Break Date: Data Missing
+- EXPMA State: EXPMA Not Expanded
+- EXPMA Spread: -7.0%
+- EXPMA Stack Age: 0
+- EXPMA Start: Data Missing
+- EXPMA Expansion Break: Not Expanded
+- EXPMA Break Reason: EMA5 <= EMA10
+- EXPMA Break Date: Data Missing
+- Gain EXPMA to MA: Data Missing
+- Gain MA to Now: Data Missing
+- Gain EXPMA to Now: Data Missing
+- Days Above 50DMA: 0
+- MA Stack Age: 0
+- Extension from 20DMA: -11.0%
+- Pivot Gap: -25.2%
+- Timing Score: 9/100
+- Setup Quality: 0/35
+- Breakout Readiness: 0/30
+- Volume / Demand: 0/20
+- Entry Risk: 9/15
+- Pullback Sequence: -17.7% / -22.0% / -13.5% / -14.7%
+- Pullback Volume Detail: -17.7% vol 1.86x avg20 / 1.31x prior | -22.0% vol 1.03x avg20 / 0.76x prior | -13.5% vol 1.02x avg20 / 0.97x prior | -14.7% vol 0.93x avg20 / 1.02x prior
+- VCP Volume State: Mixed
+- Tightness: Messy
+- Pivot: 282.10
+- Support: 207.00
+- Support Basis: 20D low excluding latest bar
+- Status: Trend Break
+- Classification: Repair Needed
+- Current Session Context: No current extended-hours data
+- Key Level: Pivot 282.10; needs reclaim/hold above for confirmation
+- Invalidation Level: 207.00
+- Comment: Trend gate fail; No Trend; MA MA Not Expanded; short MA Short-Term Weakening; EXPMA EXPMA Not Expanded; -25.2% vs pivot; pullbacks -17.7% / -22.0% / -13.5% / -14.7%; volume Mixed
+
+## Post-Market Rules
+- Actionable Now is strongest when price closes near/above pivot with demand expansion and controlled entry risk.
+- Daily close and daily volume remain the source of truth for confirmed signals.
+- Missing data must be marked as Data Missing.
